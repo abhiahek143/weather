@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.aqi-good {
+  color: #00e676;
+}
+
+.aqi-moderate {
+  color: #ffeb3b;
+}
+
+.aqi-bad {
+  color: #ba3615;
+}
